@@ -30,13 +30,13 @@ Hello! I'm **Sankar**, a passionate Full Stack Developer who loves transforming 
 ### 💻 Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,php,c,cpp,cs" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,php,c" />
 </p>
 
 ### 🎨 Frontend Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,angular,vue,redux,tailwind,bootstrap,sass,materialui" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,angular,vue,tailwind,bootstrap,sass" />
 </p>
 
 ### ⚙️ Backend Development
@@ -60,13 +60,13 @@ Hello! I'm **Sankar**, a passionate Full Stack Developer who loves transforming 
 ### 🛠️ Tools & Platforms
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,figma,linux,bash,npm,pnpm,yarn" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,figma,linux,npm,pnpm" />
 </p>
 
 ### 📱 Mobile Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=reactnative,flutter,dart,kotlin,swift,androidstudio" />
+  <img src="https://skillicons.dev/icons?i=reactnative,flutter,dart,swift,androidstudio" />
 </p>
 
 ---
