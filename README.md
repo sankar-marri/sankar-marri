@@ -1,45 +1,116 @@
-# SANKAR MARRI
+# ✨ SANKAR | FULL STACK DEVELOPER
 
-### Forward Deployed Engineer | Aspiring MERN Stack Developer
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Frontend+%2B+Backend+Developer;Building+Modern+Web+Experiences;Turning+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=700\&lines=Full+Stack+Developer;Frontend+%2B+Backend+Developer;Building+Modern+Web+Experiences;Turning+Ideas+Into+Reality)" /> \</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=16A34A&center=true&vCenter=true&width=650&lines=Frontend+Developer;Building+Modern+Web+Experiences;Learning+Full+Stack+Development" alt="Developer introduction" />
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Developer-Full%20Stack-00F7FF?style=for-the-badge&logo=code&logoColor=black](https://img.shields.io/badge/Developer-Full%20Stack-00F7FF?style=for-the-badge\&logo=code\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Passion-Creativity-purple?style=for-the-badge](https://img.shields.io/badge/Passion-Creativity-purple?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Always-Learning-success?style=for-the-badge](https://img.shields.io/badge/Always-Learning-success?style=for-the-badge)" /> \</p>
 
-<p align="center">
-  <a href="https://github.com/sankar-marri">
-    <img src="https://img.shields.io/badge/GitHub-sankar--marri-181717?style=flat-square&logo=github" />
-  </a>
-</p>
+---
 
-## About Me
+## 👨‍💻 About Me
 
-I am Sankar Marri, a developer passionate about building modern web applications and creative digital experiences.
+Hello! I'm **Sankar**, a passionate Full Stack Developer who loves transforming ideas into powerful digital experiences.
 
-Currently focused on frontend development and growing towards becoming a MERN Stack Developer.
+- 💻 Building modern and responsive web applications.
+- 🎨 Passionate about UI/UX and creative web design.
+- ⚡ Exploring modern frontend and backend technologies.
+- 🧠 Focused on problem-solving and clean code.
+- 🚀 Always learning, building, and growing.
+- 🤝 Interested in collaborating on innovative projects.
 
-## Technology Stack
+---
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,git,github,vscode" alt="Technology skills" />
-</p>
+## ⚡ My Technology Universe
 
-## Featured Work
+### 💻 Programming Languages
 
-- [Developer Portfolio](https://marrsankarsportfolio.netlify.app/)
-- [Portfolio Website](https://sankar-portfolio-psi.vercel.app/)
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=js,ts,python,java,php,c](https://skillicons.dev/icons?i=js,ts,python,java,php,c)" /> \</p>
 
-## GitHub Statistics
+### 🎨 Frontend Development
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sankar-marri&show_icons=true&theme=transparent&hide_border=true" width="100%" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,angular,vue,tailwind,bootstrap,sass](https://skillicons.dev/icons?i=html,css,react,nextjs,angular,vue,tailwind,bootstrap,sass)" />
+\</p>
 
-## Contact
+### ⚙️ Backend Development
 
-- GitHub: [@sankar-marri](https://github.com/sankar-marri)
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/feed/)
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,django,flask,fastapi,spring,laravel,dotnet](https://skillicons.dev/icons?i=nodejs,express,nestjs,django,flask,fastapi,spring,laravel,dotnet)" />
+\</p>
 
-<p align="center">
-  Building Skills. Creating Solutions. Growing Every Day.
-</p>
+### 🗄️ Database & Storage
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite,redis,firebase,supabase](https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite,redis,firebase,supabase)" /> \</p>
+
+### ☁️ Cloud & DevOps
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,jenkins,githubactions,nginx,vercel,netlify](https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,jenkins,githubactions,nginx,vercel,netlify)" />
+\</p>
+
+### 🛠️ Tools & Platforms
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,figma,linux,npm,pnpm](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,figma,linux,npm,pnpm)" />
+\</p>
+
+### 📱 Mobile Development
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=reactnative,flutter,dart,swift,androidstudio](https://skillicons.dev/icons?i=reactnative,flutter,dart,swift,androidstudio)" />
+\</p>
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sankar-marri&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sankar-marri\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sankar-marri&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sankar-marri\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+## 🔥 Contribution Streak
+
+\<p align="center">
+&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=sankar-marri&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=sankar-marri\&theme=tokyonight\&hide_border=true\&background=0D1117)" />
+\</p>
+
+## 🏆 GitHub Achievements
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=sankar-marri&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1](https://github-profile-trophy.vercel.app/?username=sankar-marri\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&row=1)" />
+\</p>
+
+---
+
+## 🌐 Let's Connect
+
+\<p align="left">
+&#x20; \<a href="[https://github.com/sankar-marri](https://github.com/sankar-marri)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:marrinandhini24\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+## 💭 My Developer Philosophy
+
+> "Code is not just about solving problems. It's about creating possibilities."
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=sankar-marri&label=PROFILE%20VIEWS&color=00F7FF&style=for-the-badge](https://komarev.com/ghpvc/?username=sankar-marri\&label=PROFILE%20VIEWS\&color=00F7FF\&style=for-the-badge)" />
+\</p>
+
+\<h3 align="center">
+&#x20; ⚡ BUILD. CREATE. INNOVATE. REPEAT. ⚡
+\</h3>
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my GitHub profile!&#x20;
+\</p>
+
